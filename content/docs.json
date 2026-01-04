@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Getting Started",
+    "slug": "/docs/getting-started",
+    "content": "This is your first documentation page..."
+  },
+  {
+    "title": "Installation",
+    "slug": "/docs/installation",
+    "content": "Follow these steps..."
+  }
+]
